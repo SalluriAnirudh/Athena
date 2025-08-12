@@ -1,0 +1,38 @@
+.top-navigation {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 0;
+  height: 48px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-tabs {
+  display: flex;
+  height: 100%;
+}
+
+.nav-tab {
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  text-decoration: none;
+  color: #666;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s ease;
+  font-size: 14px;
+  font-weight: 500;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.nav-tab:hover {
+  color: #333;
+  background-color: #f8f9fa;
+}
+
+.nav-tab.active {
+  color: #2196f3;
+  border-bottom-color: #2196f3;
+  background-color: #f8f9fa;
+}
